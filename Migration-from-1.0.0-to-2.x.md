@@ -9,11 +9,11 @@ However, if you're **upgrading from version 1.0.0** to version `2.x`, please fol
 - Navigate to Home Assistant and go to `Settings > Device & Services`.
 - Locate and select the "Elmo/IESS Alarm" integration.
   
-  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/f6b50e09-231a-47d2-ae70-4587b7e3a426">
+  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/4abc6f51-e7ce-4988-809f-b4e20c1f6474">
   
 - Click on the three dots, then choose "Delete" to remove the integration.
 
-  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/62b29202-bb69-49ff-a7a4-c85541d10e8b">
+  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/74d329c2-c8bb-4741-ac1f-a0f7df28451f">
 
 - If installed manually (not via HACS), delete the folder named `custom_components/elmo_iess_alarm` in your HA configuration folder.
 - Install the updated integration in `custom_components/econnect_metronet`.
@@ -21,7 +21,7 @@ However, if you're **upgrading from version 1.0.0** to version `2.x`, please fol
 - Go back to `Settings > Device & Services` in Home Assistant and opt for "Add Integration".
 - Search and select "e-Connect/Metronet Alarm", then continue with its installation.
 
-  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/5832ec1d-8723-4133-9035-39c7d6ea8ac7">
+  <img width="400" alt="image" src="https://github.com/palazzem/ha-econnect-alarm/assets/1560405/e2e36dcb-e733-4866-96c4-1255f4da514c">
 
 ### Dashboard Updates
 
